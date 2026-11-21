@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F4EEFF">
+    <title>Respira | Saúde Mental</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#inicio" class="logo">
+            <span class="logo-symbol">✳</span>
+            respira<span class="logo-dot">.</span>
+        </a>
+        <nav class="navigation">
+            <a href="#sentimentos">Sentimentos</a>
+            <a href="#cuidado">Autocuidado</a>
+            <a href="#campanha">Nossa campanha</a>
+        </nav>
+        <a href="#ajuda" class="header-button">
+            Encontre apoio
+        </a>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+            <div class="hero-decorations" aria-hidden="true">
+                <span class="hero-flower flower-one">✿</span>
+                <span class="hero-star star-one">✦</span>
+                <span class="hero-star star-two">✧</span>
+                <span class="hero-flower flower-two">❀</span>
+            </div>
+
+            <div class="hero-content">
+            
+
+                <h1>
+                    Você não precisa
+                    <span>dar conta</span>
+                    de tudo.
+                </h1>
+
+                <p class="hero-description">
+                    Às vezes, tudo o que precisamos é de uma pausa,
+                    um respiro e alguém que nos lembre que não estamos sozinhos.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#sentimentos" class="button-primary">
+                        Quero me cuidar <span>↗</span>
+                    </a>
+                    <a href="#cuidado" class="button-text">
+                        Preciso de uma pausa
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    <span>♡</span>
+                    Seu sentimento merece espaço.
+                </div>
+            </div>
+
+            <!-- ILUSTRAÇÃO -->
+            <div class="hero-visual">
+                <div class="decoration decoration-star">✦</div>
+                <div class="decoration decoration-dot"></div>
+
+                <div class="illustration">
+                    <div class="illustration-top">
+                        <span>um momento para você</span>
+                        <span>✦</span>
+                    </div>
+
+                    <div class="sun"></div>
+
+                    <div class="cloud cloud-one"></div>
+                    <div class="cloud cloud-two"></div>
+
+                    <div class="mountain mountain-one"></div>
+                    <div class="mountain mountain-two"></div>
+
+                    <div class="illustration-text">
+                        <span>respire.</span>
+                        <p>
+                            Você está aqui.<br>
+                            Isso já importa.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="floating-card">
+                    <div class="floating-icon">♡</div>
+                    <div>
+                        <strong>Seja gentil</strong>
+                        <p>com você também.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SENTIMENTOS -->
+        <section class="feelings-section" id="sentimentos">
+            <div class="section-heading">
+                <span class="section-label">SEU ESPAÇO</span>
+
+                <h2>
+                    Como você está
+                    <span>se sentindo hoje?</span>
+                </h2>
+
+                <p>
+                    Não existe sentimento errado. Reconhecer o que sentimos
+                    é um primeiro passo para cuidar de nós mesmos.
+                </p>
+            </div>
+
+            <div class="feelings-grid">
+                <button class="feeling-card lilac-card"
+                    onclick="mostrarSentimento('Ansioso')">
+                    <span class="feeling-icon">☁</span>
+                    <strong>Ansioso</strong>
+                    <small>Minha mente não para.</small>
+                </button>
+
+                <button class="feeling-card blue-card"
+                    onclick="mostrarSentimento('Triste')">
+                    <span class="feeling-icon">☂</span>
+                    <strong>Triste</strong>
+                    <small>Hoje não está fácil.</small>
+                </button>
+
+                <button class="feeling-card yellow-card"
+                    onclick="mostrarSentimento('Sobrecarregado')">
+                    <span class="feeling-icon">☀</span>
+                    <strong>Sobrecarregado</strong>
+                    <small>São muitas coisas.</small>
+                </button>
+
+                <button class="feeling-card green-card"
+                    onclick="mostrarSentimento('Cansado')">
+                    <span class="feeling-icon">☕</span>
+                    <strong>Cansado</strong>
+                    <small>Preciso descansar.</small>
+                </button>
+            </div>
+
+            <div class="feeling-response" id="respostaSentimento">
+                <span class="response-heart">♡</span>
+                <p id="mensagemSentimento"></p>
+            </div>
+        </section>
+
+        <!-- AUTOCUIDADO -->
+        <section class="care-section" id="cuidado">
+            <div class="care-content">
+                <div class="care-text">
+                    <span class="section-label">
+                        UM PEQUENO MOMENTO
+                    </span>
+
+                    <h2>
+                        Vamos desacelerar
+                        <span>juntos?</span>
+                    </h2>
+
+                    <p>
+                        Você não precisa resolver tudo agora.
+                        Permita-se parar por alguns instantes
+                        e respirar no seu próprio ritmo.
+                    </p>
+
+                    <!-- EXERCÍCIO DE RESPIRAÇÃO -->
+                    <div class="breathing-box">
+                        <div class="breathing-circle" id="breathingCircle">
+                            <span id="breathingText">Respire</span>
+                        </div>
+
+                        <p id="breathingInstruction">
+                            Quando estiver pronto, comece.
+                        </p>
+
+                        <button class="breathing-button"
+                            id="breathingButton"
+                            onclick="iniciarRespiracao()">
+                            Começar exercício
+                        </button>
+                    </div>
+                </div>
+
+                <!-- FRASE -->
+                <div class="care-quote">
+                    <span class="quote-symbol">“</span>
+
+                    <h3>
+                        Você também merece
+                        o cuidado que
+                        oferece aos outros.
+                    </h3>
+
+                    <div class="quote-line"></div>
+                    <p>Não se esqueça de você.</p>
+                    <div class="quote-flower">✿</div>
+                    <div class="quote-stars">✦　✧　✦</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- APRESENTAÇÃO DA CAMPANHA -->
+        <section class="campaign-section" id="campanha">
+            <div class="campaign-card">
+                <div class="campaign-decorations" aria-hidden="true">
+                    <span class="campaign-flower">✿</span>
+                    <span class="campaign-star">✦</span>
+                    <span class="campaign-mini-star">✧</span>
+                </div>
+
+                <div class="campaign-content">
+                    <span class="campaign-label">
+                        ✦ UM PROJETO FEITO COM PROPÓSITO
+                    </span>
+
+                    <h2>
+                        Cuidar da mente
+                        é um ato de
+                        <span>amor.</span>
+                    </h2>
+
+                    <p>
+                        Somos três meninas unidas por um propósito:
+                        levar informação, acolhimento e conscientização
+                        sobre a saúde mental.
+                    </p>
+
+                    <p>
+                        Acreditamos que falar sobre o que sentimos é
+                        importante, que ninguém precisa enfrentar tudo
+                        sozinho e que pequenos gestos podem fazer a diferença.
+                    </p>
+
+                    <div class="campaign-signature">
+                        <span class="signature-star">✦</span>
+                        <span>Feito por três meninas, para todos.</span>
+                    </div>
+                </div>
+
+                <!-- FOTO DAS TRÊS INTEGRANTES -->
+                <div class="campaign-photo-area">
+                    <div class="photo-decoration photo-star">✦</div>
+                    <div class="photo-decoration photo-heart">♡</div>
+
+                    <div class="campaign-photo">
+                        <img src="grupo.jpg"
+                    alt="Foto das três integrantes da campanha de saúde mental">
+            </div>
+
+            <div class="photo-caption">
+                <span>Um propósito.</span>
+                <strong>Três corações.</strong>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- APOIO EMOCIONAL -->
+        <section class="help-section" id="ajuda">
+            <div class="help-card">
+                <div class="help-content">
+                    <span class="section-label">
+                        VOCÊ NÃO PRECISA PASSAR POR ISSO SOZINHO
+                    </span>
+
+                    <h2>
+                        Pedir ajuda também é
+                        <span>coragem.</span>
+                    </h2>
+
+                    <p>
+                        Você não precisa enfrentar tudo sozinho.
+                        Conversar com alguém de confiança ou com
+                        um profissional pode fazer diferença.
+                    </p>
+
+                    <a href="https://www.cvv.org.br/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="help-button">
+                        Encontrar apoio <span>↗</span>
+                    </a>
+                </div>
+
+                <div class="help-side">
+                    <div class="help-icon">♡</div>
+                    <h3>Precisa conversar?</h3>
+
+                    <p>
+                        O CVV oferece apoio emocional gratuito
+                        e sigiloso.
+                    </p>
+
+                    <a href="tel:188" class="cvv-number">188</a>
+                    <span>Atendimento 24 horas</span>
+                </div>
+            </div>
+
+            <!-- EMERGÊNCIA -->
+            <div class="emergency-note">
+                <span class="emergency-icon">♡</span>
+                <p>
+                    <strong>Se você estiver em perigo imediato</strong>,
+                    procure um pronto-socorro ou ligue para o SAMU, pelo 192.
+                </p>
+            </div>
+        </section>
+
+        <!-- MENSAGEM FINAL -->
+        <section class="final-section">
+            <div class="final-flowers" aria-hidden="true">
+                ✿　✧　❀
+            </div>
+
+            <span>LEMBRE-SE</span>
+
+            <h2>
+                A sua vida não precisa
+                ser perfeita para
+                <span>ser preciosa.</span>
+            </h2>
+
+            <p>Vá no seu tempo. Um passo de cada vez.</p>
+
+            <a href="#inicio" class="back-top">
+                Voltar ao início ↑
+            </a>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#inicio" class="logo">
+            <span class="logo-symbol">✳</span>
+            respira<span class="logo-dot">.</span>
+        </a>
+
+        <p>Um lembrete de que cuidar de você importa.</p>
+
+        <span class="footer-copy">
+            Campanha de conscientização sobre saúde mental.
+        </span>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // =============================
+        // MENSAGENS DOS SENTIMENTOS
+        // =============================
+        function mostrarSentimento(sentimento) {
+            const mensagens = {
+                "Ansioso":
+                "Tudo bem se sua mente estiver acelerada. Você não precisa resolver tudo de uma vez. Tente focar apenas no próximo passo.",
+
+                "Triste":
+                "Você não precisa esconder o que sente. Dê espaço para suas emoções e, se puder, converse com alguém que te faça sentir seguro.",
+
+                "Sobrecarregado":
+                "Você não precisa carregar tudo ao mesmo tempo. Se possível, faça uma pausa e escolha apenas uma coisa para cuidar agora.",
+
+                "Cansado":
+                "Descansar não é perder tempo. Seu corpo e sua mente também precisam de cuidado e pausa."
+            };
+
+            const resposta = document.getElementById("respostaSentimento");
+            const mensagem = document.getElementById("mensagemSentimento");
+
+            mensagem.innerText = mensagens[sentimento];
+            resposta.style.display = "flex";
+
+            resposta.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        }
+
+        // =============================
+        // EXERCÍCIO DE RESPIRAÇÃO
+        // =============================
+        let respiracaoAtiva = false;
+        let intervaloRespiracao;
+
+        function iniciarRespiracao() {
+            if (respiracaoAtiva) return;
+
+            respiracaoAtiva = true;
+
+            const circulo = document.getElementById("breathingCircle");
+            const texto = document.getElementById("breathingText");
+            const instrucoes = document.getElementById("breathingInstruction");
+            const botao = document.getElementById("breathingButton");
+
+            botao.innerText = "Encerrar exercício";
+            botao.onclick = pararRespiracao;
+
+            let etapa = 0;
+
+            const fases = [
+                {
+                    texto: "Inspire",
+                    instrucao: "Puxe o ar suavemente...",
+                    classe: "expand",
+                    duracao: 4000
+                },
+                {
+                    texto: "Expire",
+                    instrucao: "Solte o ar devagar...",
+                    classe: "shrink",
+                    duracao: 6000
+                }
+            ];
+
+            function executarFase() {
+                if (!respiracaoAtiva) return;
+
+                const fase = fases[etapa];
+
+                texto.innerText = fase.texto;
+                instrucoes.innerText = fase.instrucao;
+                circulo.className = "breathing-circle " + fase.classe;
+
+                intervaloRespiracao = setTimeout(() => {
+                    etapa = (etapa + 1) % fases.length;
+                    executarFase();
+                }, fase.duracao);
+            }
+
+            executarFase();
+        }
+
+        // =============================
+        // ENCERRAR RESPIRAÇÃO
+        // =============================
+        function pararRespiracao() {
+            respiracaoAtiva = false;
+            clearTimeout(intervaloRespiracao);
+
+            const circulo = document.getElementById("breathingCircle");
+            const texto = document.getElementById("breathingText");
+            const instrucoes = document.getElementById("breathingInstruction");
+            const botao = document.getElementById("breathingButton");
+
+            circulo.className = "breathing-circle";
+            texto.innerText = "Respire";
+            instrucoes.innerText = "Quando estiver pronto, comece.";
+
+            botao.innerText = "Começar exercício";
+            botao.onclick = iniciarRespiracao;
+        }
+    </script>
+</body>
+</html>

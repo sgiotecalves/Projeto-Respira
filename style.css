@@ -1,0 +1,1833 @@
+/* ==========================================
+   RESPIRA - CAMPANHA DE SAÚDE MENTAL
+   Lilás, azul, amarelo e floral
+========================================== */
+
+:root {
+    --lilac: #A18ADE;
+    --lilac-dark: #8069C0;
+    --lilac-light: #F0EAFE;
+    --lilac-soft: #E5DBFA;
+
+    --blue: #DCEEFF;
+    --blue-dark: #819DD5;
+
+    --yellow: #F6E39A;
+    --yellow-dark: #D9BD58;
+
+    --green: #E8F2E9;
+
+    --text: #302944;
+    --text-soft: #7E7893;
+
+    --white: #FFFFFF;
+    --background: #FCFBFE;
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+    background: #DCD0FA;
+    color: #4D3B7C;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.header {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 25px 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 25px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.logo-symbol {
+    color: var(--lilac);
+    font-size: 23px;
+}
+
+.logo-dot {
+    color: var(--lilac);
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.navigation a {
+    font-size: 13px;
+    color: var(--text-soft);
+    transition: .3s;
+}
+
+.navigation a:hover {
+    color: var(--lilac-dark);
+}
+
+.header-button {
+    background: var(--lilac-light);
+    color: var(--lilac-dark);
+
+    padding: 13px 20px;
+    border-radius: 50px;
+
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+
+    transition: .3s;
+}
+
+.header-button:hover {
+    background: var(--lilac-soft);
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero {
+    position: relative;
+    min-height: 600px;
+    max-width: 1250px;
+    margin: auto;
+    padding: 90px 35px 90px;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 50px;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content,
+.hero-visual {
+    position: relative;
+    z-index: 1;
+    min-width: 0;
+}
+
+.hero-content {
+    max-width: 540px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.hero-content .eyebrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+}
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    background: #F2EDFF;
+    color: #8671C3;
+
+    padding: 10px 15px;
+    border-radius: 50px;
+
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+.eyebrow-dot {
+    width: 7px;
+    height: 7px;
+
+    background: var(--lilac);
+    border-radius: 50%;
+}
+
+.hero h1 {
+    font-family: 'Manrope', sans-serif;
+
+    font-size: clamp(44px, 5.2vw, 72px);
+    font-weight: 800;
+    line-height: 1.08;
+
+    letter-spacing: -3px;
+    overflow-wrap: break-word;
+
+    margin: 28px 0;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--lilac);
+}
+
+.hero-description {
+    max-width: 440px;
+
+    color: var(--text-soft);
+
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+
+    margin-top: 32px;
+}
+
+.button-primary {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    background: var(--lilac);
+    color: white;
+
+    padding: 17px 23px;
+    border-radius: 13px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.button-primary:hover {
+    background: var(--lilac-dark);
+    transform: translateY(-3px);
+}
+
+.button-text {
+    padding: 15px 10px;
+
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: .3s;
+}
+
+.button-text:hover {
+    color: var(--lilac-dark);
+}
+
+.hero-note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 35px;
+
+    color: var(--text-soft);
+    font-size: 12px;
+}
+
+.hero-note span {
+    color: var(--lilac);
+    font-size: 19px;
+}
+
+/* ==========================================
+   DECORAÇÕES DO HERO
+========================================== */
+
+.hero-decorations {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.flower-one,
+.flower-two,
+.star-one,
+.star-two {
+    position: absolute;
+}
+
+.flower-one {
+    top: 30px;
+    left: 5%;
+    color: #B9A5E9;
+    opacity: .65;
+    font-size: 32px;
+    transform: rotate(-15deg);
+}
+
+.flower-two {
+    bottom: 45px;
+    left: 43%;
+    color: #D9B94F;
+    opacity: .75;
+    font-size: 25px;
+    transform: rotate(12deg);
+}
+
+.star-one {
+    top: 90px;
+    right: 5%;
+    color: #E4C85C;
+    font-size: 27px;
+}
+
+.star-two {
+    bottom: 80px;
+    right: 46%;
+    color: #A5C5EB;
+    font-size: 18px;
+}
+
+/* ==========================================
+   ILUSTRAÇÃO
+========================================== */
+
+.hero-visual {
+    position: relative;
+    width: 100%;
+    max-width: 510px;
+    margin: auto;
+}
+
+.illustration {
+    position: relative;
+    overflow: hidden;
+    height: 480px;
+    background: #E9E3FA;
+    border-radius: 230px 230px 30px 30px;
+}
+
+.illustration-top {
+    position: absolute;
+    top: 30px;
+    left: 0;
+    right: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    color: #8174B2;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+.sun {
+    position: absolute;
+
+    width: 120px;
+    height: 120px;
+
+    background: var(--yellow);
+    border-radius: 50%;
+
+    top: 105px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.cloud {
+    position: absolute;
+    width: 100px;
+    height: 35px;
+
+    background: rgba(255, 255, 255, .75);
+    border-radius: 50px;
+}
+
+.cloud::before,
+.cloud::after {
+    content: "";
+    position: absolute;
+
+    background: inherit;
+    border-radius: 50%;
+}
+
+.cloud::before {
+    width: 40px;
+    height: 40px;
+    top: -17px;
+    left: 20px;
+}
+
+.cloud::after {
+    width: 35px;
+    height: 35px;
+    top: -10px;
+    right: 15px;
+}
+
+.cloud-one {
+    top: 150px;
+    left: 35px;
+}
+
+.cloud-two {
+    top: 200px;
+    right: 20px;
+    transform: scale(.75);
+}
+
+.mountain {
+    position: absolute;
+    width: 600px;
+    height: 250px;
+    border-radius: 50%;
+}
+
+.mountain-one {
+    background: #B8A9E6;
+    bottom: -110px;
+    left: -170px;
+    transform: rotate(-15deg);
+}
+
+.mountain-two {
+    background: #9A88D1;
+    bottom: -140px;
+    right: -200px;
+    transform: rotate(20deg);
+}
+
+.illustration-text {
+    position: absolute;
+    z-index: 2;
+
+    bottom: 70px;
+    left: 35px;
+
+    color: white;
+}
+
+.illustration-text span {
+    font-family: 'Manrope', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.illustration-text p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 8px;
+    opacity: .9;
+}
+
+.decoration {
+    position: absolute;
+    border-radius: 50%;
+    z-index: 3;
+}
+
+.decoration-star {
+    width: auto;
+    height: auto;
+    background: none;
+
+    color: var(--yellow-dark);
+
+    top: 40px;
+    right: -10px;
+    font-size: 35px;
+}
+
+.decoration-dot {
+    width: 13px;
+    height: 13px;
+    background: #A5C9F5;
+
+    bottom: 70px;
+    left: -15px;
+}
+
+.floating-card {
+    position: absolute;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    background: white;
+    border-radius: 17px;
+
+    padding: 15px 20px;
+
+    box-shadow: 0 15px 45px rgba(63, 47, 100, .09);
+
+    bottom: 40px;
+    right: -25px;
+}
+
+.floating-icon {
+    width: 42px;
+    height: 42px;
+
+    display: grid;
+    place-items: center;
+
+    background: #F3EEFF;
+    color: var(--lilac-dark);
+
+    border-radius: 13px;
+    font-size: 20px;
+}
+
+.floating-card strong {
+    font-size: 12px;
+}
+
+.floating-card p {
+    color: var(--text-soft);
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+/* ==========================================
+   SENTIMENTOS
+========================================== */
+
+.feelings-section {
+    padding: 100px 35px;
+    background: white;
+}
+
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.section-label {
+    color: var(--lilac-dark);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.section-heading h2,
+.care-text h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 42px;
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.section-heading h2 span,
+.care-text h2 span {
+    color: var(--lilac);
+}
+
+.section-heading p {
+    color: var(--text-soft);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.feelings-grid {
+    max-width: 950px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.feeling-card {
+    border: 1px solid transparent;
+    border-radius: 21px;
+
+    padding: 28px 20px;
+    text-align: left;
+
+    transition: .3s;
+}
+
+.feeling-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(50, 40, 90, .06);
+}
+
+.lilac-card {
+    background: #F1ECFF;
+}
+
+.blue-card {
+    background: #EAF4FF;
+}
+
+.yellow-card {
+    background: #FFF7DF;
+}
+
+.green-card {
+    background: #EDF5EF;
+}
+
+.feeling-icon {
+    display: block;
+    font-size: 29px;
+    margin-bottom: 23px;
+}
+
+.feeling-card strong {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.feeling-card small {
+    color: var(--text-soft);
+    font-size: 11px;
+}
+
+.feeling-response {
+    display: none;
+
+    max-width: 950px;
+    margin: 25px auto 0;
+    padding: 22px;
+
+    background: #F8F5FF;
+    border-radius: 17px;
+
+    align-items: center;
+    gap: 15px;
+}
+
+.response-heart {
+    color: var(--lilac);
+    font-size: 25px;
+}
+
+.feeling-response p {
+    color: #655B82;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* ==========================================
+   AUTOCUIDADO
+========================================== */
+
+.care-section {
+    padding: 100px 35px;
+    background: #F6F3FC;
+}
+
+.care-content {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+    gap: 60px;
+
+    align-items: center;
+}
+
+.care-text h2 {
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+.care-text > p {
+    max-width: 440px;
+    color: var(--text-soft);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* RESPIRAÇÃO */
+
+.breathing-box {
+    max-width: 420px;
+    margin-top: 35px;
+    padding: 30px;
+
+    background: white;
+    border-radius: 25px;
+    text-align: center;
+}
+
+.breathing-circle {
+    width: 130px;
+    height: 130px;
+
+    display: grid;
+    place-items: center;
+
+    margin: 10px auto 25px;
+
+    background: #E9E2FB;
+    border: 8px solid #F6F2FF;
+    border-radius: 50%;
+
+    color: #8270B9;
+    font-weight: 700;
+
+    transition: transform 4s ease-in-out, background 4s ease-in-out;
+}
+
+.breathing-circle.expand {
+    transform: scale(1.3);
+    background: #C7B6F1;
+}
+
+.breathing-circle.shrink {
+    transform: scale(.8);
+    background: #E9E2FB;
+    transition-duration: 6s;
+}
+
+#breathingInstruction {
+    color: var(--text-soft);
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.breathing-button {
+    border: none;
+    background: var(--lilac);
+    color: white;
+
+    padding: 13px 23px;
+    border-radius: 50px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.breathing-button:hover {
+    background: var(--lilac-dark);
+}
+
+/* FRASE */
+
+.care-quote {
+    position: relative;
+    overflow: hidden;
+
+    min-height: 430px;
+
+    background: #DDEBFA;
+    border-radius: 27px;
+
+    padding: 40px;
+}
+
+.quote-symbol {
+    color: #94B7E5;
+    font-family: Georgia, serif;
+    font-size: 70px;
+    line-height: 1;
+}
+
+.care-quote h3 {
+    max-width: 300px;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 30px;
+    line-height: 1.4;
+    letter-spacing: -.7px;
+
+    margin-top: 10px;
+}
+
+.quote-line {
+    width: 40px;
+    height: 3px;
+    background: #94B7E5;
+    margin: 25px 0;
+}
+
+.care-quote > p {
+    color: #657D9F;
+    font-size: 13px;
+}
+
+.quote-flower {
+    position: absolute;
+    right: -10px;
+    bottom: -30px;
+
+    color: #A4BDE2;
+    font-size: 180px;
+
+    transform: rotate(-15deg);
+    opacity: .5;
+}
+
+.quote-stars {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+
+    color: #D6B950;
+    font-size: 16px;
+}
+
+/* ==========================================
+   CAMPANHA - TRÊS INTEGRANTES
+========================================== */
+
+.campaign-section {
+    padding: 80px 35px;
+    background: white;
+}
+
+.campaign-card {
+    position: relative;
+    overflow: hidden;
+
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px;
+
+    border-radius: 35px;
+    background: #F0EAFE;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+    align-items: center;
+    gap: 55px;
+}
+
+.campaign-decorations {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.campaign-content,
+.campaign-photo-area {
+    position: relative;
+    z-index: 1;
+    min-width: 0;
+}
+
+.campaign-flower {
+    position: absolute;
+    top: 15px;
+    left: 45%;
+
+    color: #B9A5E9;
+    opacity: .35;
+
+    font-size: 50px;
+    transform: rotate(15deg);
+}
+
+.campaign-star {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+
+    color: #E5C85B;
+    opacity: .7;
+    font-size: 25px;
+}
+
+.campaign-mini-star {
+    position: absolute;
+    top: 35px;
+    right: 35px;
+
+    color: #A6C7EF;
+    font-size: 23px;
+}
+
+.campaign-content {
+    max-width: 500px;
+}
+
+.campaign-label {
+    color: #907ACB;
+    font-size: 10px;
+    letter-spacing: 1.8px;
+    font-weight: 700;
+}
+
+.campaign-content h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 48px;
+    line-height: 1.2;
+    letter-spacing: -1.8px;
+    margin: 24px 0;
+    color: #302944;
+}
+
+.campaign-content h2 span {
+    color: #957DD3;
+}
+
+.campaign-content > p {
+    color: #77718C;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.campaign-signature {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+
+    color: #8B77C5;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.signature-star {
+    color: #E5C85B;
+    font-size: 22px;
+}
+
+/* FOTO */
+
+.campaign-photo-area {
+    position: relative;
+    max-width: 390px;
+    width: 100%;
+    margin: auto;
+}
+
+.campaign-photo {
+    width: 100%;
+    height: 410px;
+    padding: 10px;
+
+    background: white;
+    border-radius: 28px;
+
+    transform: rotate(2deg);
+    box-shadow: 0 15px 40px rgba(99, 75, 155, .08);
+}
+
+.campaign-photo img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 21px;
+    display: block;
+}
+
+.photo-decoration {
+    position: absolute;
+    z-index: 2;
+}
+
+.photo-star {
+    top: -22px;
+    right: -15px;
+    color: #E6C957;
+    font-size: 40px;
+}
+
+.photo-heart {
+    bottom: 75px;
+    left: -25px;
+
+    width: 50px;
+    height: 50px;
+
+    display: grid;
+    place-items: center;
+
+    background: #DCEBFF;
+    border-radius: 18px;
+
+    color: #819DD8;
+    font-size: 27px;
+}
+
+.photo-caption {
+    position: absolute;
+    bottom: -22px;
+    right: 10px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    background: white;
+    padding: 15px 22px;
+    border-radius: 16px;
+
+    box-shadow: 0 10px 30px rgba(65, 52, 102, .08);
+    transform: rotate(-2deg);
+}
+
+.photo-caption span {
+    color: #9B91B5;
+    font-size: 11px;
+}
+
+.photo-caption strong {
+    color: #7160B0;
+    font-size: 13px;
+}
+
+/* ==========================================
+   APOIO EMOCIONAL
+========================================== */
+
+.help-section {
+    padding: 100px 35px;
+    background: white;
+}
+
+.help-card {
+    max-width: 1100px;
+    margin: auto;
+
+    background: #EDE7FB;
+    border-radius: 28px;
+    padding: 55px;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr);
+    gap: 50px;
+
+    align-items: center;
+}
+
+.help-content h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 45px;
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.help-content h2 span {
+    color: var(--lilac);
+}
+
+.help-content > p {
+    max-width: 400px;
+    color: var(--text-soft);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.help-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-top: 25px;
+
+    background: var(--lilac);
+    color: white;
+
+    padding: 15px 22px;
+    border-radius: 12px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.help-button:hover {
+    background: var(--lilac-dark);
+    transform: translateY(-2px);
+}
+
+.help-side {
+    background: white;
+    border-radius: 22px;
+    padding: 30px;
+    text-align: center;
+}
+
+.help-icon {
+    width: 60px;
+    height: 60px;
+
+    display: grid;
+    place-items: center;
+
+    background: #F2EDFF;
+    color: var(--lilac);
+
+    border-radius: 20px;
+    margin: 0 auto 15px;
+
+    font-size: 28px;
+}
+
+.help-side h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.help-side p {
+    color: var(--text-soft);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.cvv-number {
+    display: block;
+
+    color: var(--lilac-dark);
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+
+    margin: 15px 0 5px;
+}
+
+.help-side > span {
+    color: var(--text-soft);
+    font-size: 11px;
+}
+
+.emergency-note {
+    max-width: 1100px;
+    margin: 25px auto 0;
+    padding: 18px 22px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    background: #F5F8FF;
+    border: 1px solid #E5ECFA;
+    border-radius: 15px;
+}
+
+.emergency-icon {
+    color: #91A9D6;
+    font-size: 23px;
+}
+
+.emergency-note p {
+    color: #75839C;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.emergency-note strong {
+    color: #586B8B;
+}
+
+/* ==========================================
+   MENSAGEM FINAL
+========================================== */
+
+.final-section {
+    position: relative;
+    overflow: hidden;
+
+    padding: 90px 25px;
+    background: #F7F4FD;
+    text-align: center;
+}
+
+.final-flowers {
+    color: #B7A2E7;
+    font-size: 27px;
+    letter-spacing: 12px;
+    margin-bottom: 25px;
+    opacity: .8;
+}
+
+.final-section > span {
+    color: var(--lilac-dark);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.final-section h2 {
+    max-width: 700px;
+    margin: 25px auto;
+
+    font-family: 'Manrope', sans-serif;
+    font-size: 45px;
+    letter-spacing: -1.5px;
+    line-height: 1.3;
+}
+
+.final-section h2 span {
+    color: var(--lilac);
+}
+
+.final-section p {
+    color: var(--text-soft);
+    font-size: 14px;
+}
+
+.back-top {
+    display: inline-block;
+    margin-top: 30px;
+
+    color: var(--lilac-dark);
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.back-top:hover {
+    transform: translateY(-3px);
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer {
+    max-width: 1250px;
+    margin: auto;
+    padding: 30px 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer p {
+    color: var(--text-soft);
+    font-size: 12px;
+}
+
+.footer-copy {
+    color: #A29DB0;
+    font-size: 10px;
+}
+
+/* ==========================================
+   ANIMAÇÕES
+========================================== */
+
+.flower-one,
+.flower-two,
+.star-one,
+.star-two,
+.campaign-flower,
+.campaign-star,
+.campaign-mini-star {
+    animation: floatDecoration 4s ease-in-out infinite;
+}
+
+.star-two,
+.campaign-mini-star {
+    animation-delay: 1.5s;
+}
+
+@keyframes floatDecoration {
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -7px;
+    }
+}
+
+/* ==========================================
+   TABLETS
+========================================== */
+
+@media (max-width: 900px) {
+    .header {
+        padding: 22px;
+    }
+
+    .navigation {
+        gap: 15px;
+    }
+
+    .hero {
+        gap: 30px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .illustration {
+        height: 400px;
+    }
+
+    .feelings-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 600px;
+    }
+
+    .care-content {
+        gap: 30px;
+    }
+
+    .help-card {
+        padding: 35px;
+    }
+
+    .campaign-card {
+        padding: 40px;
+        gap: 35px;
+    }
+
+    .campaign-content h2 {
+        font-size: 40px;
+    }
+
+    .campaign-photo {
+        height: 350px;
+    }
+}
+
+/* ==========================================
+   CELULAR
+========================================== */
+
+@media (max-width: 650px) {
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* HEADER */
+
+    .header {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 12px;
+
+        padding: 17px 18px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .navigation {
+        display: flex;
+        grid-column: 1 / -1;
+
+        width: 100%;
+        gap: 20px;
+
+        overflow-x: auto;
+        white-space: nowrap;
+
+        padding: 5px 0 10px;
+
+        scrollbar-width: none;
+    }
+
+    .navigation::-webkit-scrollbar {
+        display: none;
+    }
+
+    .navigation a {
+        font-size: 12px;
+    }
+
+    .header-button {
+        padding: 11px 14px;
+        font-size: 11px;
+    }
+
+    /* HERO */
+
+    .hero {
+        width: 100%;
+        padding: 40px 20px 60px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 45px;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero h1 {
+        font-size: clamp(39px, 11vw, 52px);
+        line-height: 1.12;
+        letter-spacing: -1.8px;
+        margin: 24px 0;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .hero-actions {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .button-primary {
+        width: 100%;
+        justify-content: center;
+        min-height: 52px;
+    }
+
+    .button-text {
+        text-align: center;
+    }
+
+    .hero-note {
+        margin-top: 25px;
+    }
+
+    .hero-visual {
+        width: 90%;
+        max-width: 340px;
+        margin: auto;
+    }
+
+    .illustration {
+        width: 100%;
+        height: 360px;
+        border-radius: 190px 190px 25px 25px;
+    }
+
+    .floating-card {
+        right: -10px;
+        bottom: 25px;
+        padding: 12px;
+        max-width: 90%;
+    }
+
+    /* DECORAÇÕES HERO */
+
+    .flower-one {
+        top: 10px;
+        left: 3px;
+        font-size: 24px;
+    }
+
+    .flower-two {
+        bottom: 15px;
+        left: 5%;
+        font-size: 22px;
+    }
+
+    .star-one {
+        top: 35px;
+        right: 12px;
+        font-size: 21px;
+    }
+
+    .star-two {
+        bottom: 30px;
+        right: 8%;
+    }
+
+    /* SENTIMENTOS */
+
+    .feelings-section {
+        padding: 65px 20px;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: clamp(28px, 8vw, 36px);
+        line-height: 1.2;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .feelings-grid {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .feeling-card {
+        min-height: 145px;
+        padding: 18px 14px;
+        border-radius: 17px;
+    }
+
+    .feeling-icon {
+        font-size: 25px;
+        margin-bottom: 17px;
+    }
+
+    .feeling-card strong {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .feeling-card small {
+        font-size: 10px;
+        line-height: 1.5;
+    }
+
+    .feeling-response {
+        padding: 17px;
+        gap: 10px;
+    }
+
+    .feeling-response p {
+        font-size: 12px;
+    }
+
+    /* AUTOCUIDADO */
+
+    .care-section {
+        padding: 65px 20px;
+    }
+
+    .care-content {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+    }
+
+    .care-text h2 {
+        font-size: clamp(32px, 9vw, 42px);
+    }
+
+    .care-text > p {
+        font-size: 13px;
+    }
+
+    .breathing-box {
+        width: 100%;
+        max-width: 100%;
+        padding: 25px 15px;
+    }
+
+    .breathing-circle {
+        width: 115px;
+        height: 115px;
+    }
+
+    .breathing-circle.expand {
+        transform: scale(1.15);
+    }
+
+    .care-quote {
+        width: 100%;
+        min-height: 330px;
+        padding: 30px;
+    }
+
+    .care-quote h3 {
+        font-size: 27px;
+    }
+
+    .quote-flower {
+        font-size: 140px;
+    }
+
+    /* CAMPANHA */
+
+    .campaign-section {
+        padding: 45px 15px;
+    }
+
+    .campaign-card {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+
+        padding: 28px 20px 45px;
+        gap: 35px;
+
+        border-radius: 28px;
+    }
+
+    .campaign-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .campaign-content h2 {
+        font-size: clamp(32px, 9vw, 42px);
+        line-height: 1.2;
+        margin: 20px 0;
+    }
+
+    .campaign-content > p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .campaign-signature {
+        line-height: 1.6;
+    }
+
+    .campaign-photo-area {
+        width: 90%;
+        max-width: 300px;
+        margin: 5px auto 15px;
+    }
+
+    .campaign-photo {
+        width: 100%;
+        height: 340px;
+    }
+
+    .campaign-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .photo-heart {
+        left: -15px;
+    }
+
+    .photo-caption {
+        right: 0;
+    }
+
+    .campaign-flower {
+        top: 10px;
+        left: auto;
+        right: 20px;
+        font-size: 35px;
+    }
+
+    .campaign-star {
+        bottom: 15px;
+        left: 10px;
+        font-size: 20px;
+    }
+
+    .campaign-mini-star {
+        top: 15px;
+        right: 12px;
+        font-size: 17px;
+    }
+
+    /* APOIO */
+
+    .help-section {
+        padding: 65px 20px;
+    }
+
+    .help-card {
+        display: flex;
+        flex-direction: column;
+
+        width: 100%;
+        padding: 25px 20px;
+        gap: 25px;
+    }
+
+    .help-content h2 {
+        font-size: clamp(32px, 9vw, 40px);
+        line-height: 1.2;
+    }
+
+    .help-content > p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .help-button {
+        min-height: 48px;
+        justify-content: center;
+    }
+
+    .help-side {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .emergency-note {
+        width: 100%;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .emergency-note p {
+        font-size: 11px;
+    }
+
+    /* FINAL */
+
+    .final-section {
+        padding: 65px 20px;
+    }
+
+    .final-section h2 {
+        font-size: clamp(29px, 8.5vw, 38px);
+        line-height: 1.25;
+    }
+
+    .final-section p {
+        line-height: 1.8;
+    }
+
+    .final-flowers {
+        font-size: 22px;
+        letter-spacing: 7px;
+    }
+
+    /* RODAPÉ */
+
+    .footer {
+        width: 100%;
+        padding: 25px 20px;
+
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .footer p {
+        line-height: 1.7;
+    }
+}
+
+/* ==========================================
+   CELULARES PEQUENOS
+========================================== */
+
+@media (max-width: 360px) {
+    .header {
+        padding: 15px;
+    }
+
+    .header-button {
+        padding: 10px 12px;
+        font-size: 10px;
+    }
+
+    .hero,
+    .feelings-section,
+    .care-section,
+    .help-section {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .feelings-grid {
+        gap: 9px;
+    }
+
+    .feeling-card {
+        padding: 15px 10px;
+    }
+
+    .campaign-content h2 {
+        font-size: 31px;
+    }
+
+    .campaign-card {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}
+
+/* ==========================================
+   ACESSIBILIDADE
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+
